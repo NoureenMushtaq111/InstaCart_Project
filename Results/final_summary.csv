@@ -1,0 +1,2 @@
+Best Model,Original Accuracy,Original F1-Score,Tuned Accuracy,Tuned F1-Score,Improvement %,Total Samples,Features,Models Tested
+Random Forest,0.83777,0.8702045780028642,0.84034,0.8715030743971928,0.68%,500000,16,4
